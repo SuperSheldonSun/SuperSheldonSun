@@ -7,7 +7,7 @@ I like making ML systems fast and turning them into products people actually use
 - 📱 Building: SmartFridge, a SwiftUI app my friends and I use every week
 - 🌱 Learning: LLM inference engines (vLLM / SGLang), Apple on-device ML
 - 🤝 Open to: **2027 internships** in iOS / full-stack, AI infrastructure, and AI product roles
-- 📫 [LinkedIn](https://www.linkedin.com/in/yibo-sun-620ba6308) · ys4140@columbia.edu
+- 📫 [LinkedIn](https://www.linkedin.com/in/yibo-sun-620ba6308) 
  
 ---
  
